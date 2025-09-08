@@ -1,2 +1,2 @@
 
-echo "Hello aokutu"
+echo "Hello aokutu!"

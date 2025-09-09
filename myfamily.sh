@@ -1,2 +1,3 @@
 #corrected
-curl -s "https://learn.zone01kisumu.ke/assets/superhero/all.json" | jq -r --arg id "$HERO_ID" '.[] | select(.id == ($id | tonumber)) | .connections.relatives | gsub("\n"; " ")'
+curl -s "https://learn.zone01kisumu.ke/assets/superhero/all.json" | \
+jq -r --arg id "$HERO_ID" '.[] | select(.id == ($id | tonumber)) | .connections.relatives | gsub("\\\\n"; " ")'

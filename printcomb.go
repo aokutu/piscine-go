@@ -5,10 +5,10 @@ import "github.com/01-edu/z01"
 func PrintComb() {
 	for a:='0';a<='9';a++{
 		
-		for b:='0';b<='9';b++{
+		for b:=a+1;b<='9';b++{
 
 
-			for c:='0';c<='9';c++{
+			for c:=b+1;c<='9';c++{
 				if(a==b && b==c){
 					continue
 

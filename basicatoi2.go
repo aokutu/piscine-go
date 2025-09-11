@@ -6,6 +6,7 @@ func BasicAtoi2(s string) int {
 		if ch < '0' || ch > '9' {
 			return 0 // Reject the whole string if any non-digit is found
 		}
+		n = n*10 + int(ch-'0')
 	}
 	return n
 }

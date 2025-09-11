@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 package main
 
 import "fmt"
@@ -20,5 +19,5 @@ package piscine
 func StrLen(s string) int {
 x := []rune(s)
 return len(x)
->>>>>>> c37505d11ff0a1a0bfbf225cab1f0bb2c974148d
+}
 }

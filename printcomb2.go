@@ -1,8 +1,4 @@
-package main
-
-import (
-	"fmt"
-)
+package piscine
 
 func printCombinations() {
 	for i := 0; i <= 98; i++ {
@@ -14,8 +10,4 @@ func printCombinations() {
 		}
 	}
 	fmt.Println()
-}
-
-func main() {
-	printCombinations()
 }

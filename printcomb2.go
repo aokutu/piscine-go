@@ -1,5 +1,7 @@
 package piscine
+
 import "github.com/01-edu/z01"
+
 func PrintComb2() {
 	var o, o2, t, t2 int
 	for i := '0'; i <= '9'; i++ {

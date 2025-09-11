@@ -9,5 +9,4 @@ func StrRev(s string) string {
 		newstring = newstring + string(s[a])
 	}
 	return newstring
-
 }

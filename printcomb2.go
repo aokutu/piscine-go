@@ -1,27 +1,37 @@
-package piscine
+package main
 
 import "github.com/01-edu/z01"
 
-func printCombinations() {
-    for i := 0; i <= 98; i++ {
-        for j := i + 1; j <= 99; j++ {
-            d1 := rune('0' + i/10)
-            d2 := rune('0' + i%10)
-            z01.PrintRune(d1)
-            z01.PrintRune(d2)
+func main() {
+	PrintComb2()
+}
 
-            z01.PrintRune(' ')
-
-            d3 := rune('0' + j/10)
-            d4 := rune('0' + j%10)
-            z01.PrintRune(d3)
-            z01.PrintRune(d4)
-
-            if i != 98 || j != 99 {
-                z01.PrintRune(',')
-                z01.PrintRune(' ')
-            }
-        }
-    }
-    z01.PrintRune('\n')
+func PrintComb2() {
+	var o, o2, t, t2 int
+	for i := '0'; i <= '9'; i++ {
+		for j := '0'; j <= '9'; j++ {
+			for x := '0'; x <= '9'; x++ {
+				for y := '0'; y <= '9'; y++ {
+					o = int(i) * 10
+					t = int(j) * 1
+					o2 = int(x) * 10
+					t2 = int(y) * 1
+					if t+o >= t2+o2 {
+						continue
+					}
+					z01.PrintRune(i)
+					z01.PrintRune(j)
+					z01.PrintRune(' ')
+					z01.PrintRune(x)
+					z01.PrintRune(y)
+					if i == '9' && j == '8' && x == '9' && y == '9' {
+						break
+					}
+					z01.PrintRune(',')
+					z01.PrintRune(' ')
+				}
+			}
+		}
+	}
+	z01.PrintRune('\n')
 }

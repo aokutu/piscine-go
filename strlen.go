@@ -13,7 +13,6 @@ func StrLen(s string) int {
 count += i
   }
 return count
-=======
 package piscine
 
 func StrLen(s string) int {

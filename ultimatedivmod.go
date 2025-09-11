@@ -5,5 +5,4 @@ func UltimateDivMod(a *int, b *int) {
 	y := *a % *b
 	*a = x
 	*b = y
-
 }

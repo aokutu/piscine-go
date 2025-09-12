@@ -10,10 +10,10 @@ func Atoi(s string) int {
     return 0
   }
 sign :=1
-  if srune[0] =='-' && srune[1] >='0'  && srune[1] <='9'   {
+  if   len(srune) >= 2 && srune[0] =='-' && srune[1] >='0'  && srune[1] <='9'   {
     sign = -1
    
-  } else if srune[0] =='+' && srune[1] >='0' && srune[1] <='9'   {
+  } else if  len(srune) >= 2 &&  srune[0] =='+' && srune[1] >='0' && srune[1] <='9'   {
     sign = 1
    
   }

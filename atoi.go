@@ -9,6 +9,14 @@ func Atoi(s string) int {
   if srune[0] =='-' && srune[1] =='-'{
     return 0
   }
+sign :=1
+  if srune[0] =='-' && srune[1] >='0'  && srune[1] <='9'   {
+    sign = -1
+   
+  } else if srune[0] =='+' && srune[1] >='0' && srune[1] <='9'   {
+    sign = 1
+   
+  }
 
    if srune[0] =='+' && srune[1] =='+'{
     return 0
@@ -19,12 +27,15 @@ func Atoi(s string) int {
       return 0
     }
 
+    
     if ch >='0' && ch <='9' {
        n = n*10 +int(ch - '0')
     }
+
+    
   
     }
 
-  return n
+  return n * sign
   }
 

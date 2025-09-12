@@ -25,6 +25,8 @@ func Atoi(s string) int {
       return 0
       break
     } 
+
+  
     
     n =n*10 + int(s[a] - '0')
   } 

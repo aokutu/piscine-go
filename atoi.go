@@ -6,7 +6,7 @@ func Atoi(s string) int {
   }
   srune := []rune(s)
 
-  if srune[0] =='-' && srune[1] =='-'{
+  if len(srune) >= 2 &&  srune[0] =='-' && srune[1] =='-'{
     return 0
   }
 sign :=1

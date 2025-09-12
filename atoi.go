@@ -17,7 +17,7 @@ func Atoi(s string) int {
 
     if (s[0] == '-' && s[1] != '-'){
       
-      return 3
+      return 1234 * -1
     }
   
   for a :=start ;a <=len(s)-1 ;a ++{

@@ -5,6 +5,11 @@ import "github.com/01-edu/z01"
 func PrintNbr(n int) {
 	digits := []byte{}
 	number := n
+
+	if number <= 0 {
+		z01.PrintRune('-')
+		number =number * -1 
+	}
 	for number > 0 {
 		digit := byte(number%10) + '0'
 		digits = append(digits, digit)

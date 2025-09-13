@@ -1,10 +1,10 @@
-package piscine 
+package piscine
 
 import "github.com/01-edu/z01.PrintRune"
 
 func PrintNbr(n int) {
-digits := []byte{}
-number := n
+	digits := []byte{}
+	number := n
 	for number > 0 {
 		digit := byte(number%10) + '0'
 		digits = append(digits, digit)

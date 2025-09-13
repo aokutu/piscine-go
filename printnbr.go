@@ -8,7 +8,7 @@ func PrintNbr(n int) {
 
 	if number <= 0 {
 		z01.PrintRune('-')
-		number =number * -1 
+		number = number * -1
 	}
 	for number > 0 {
 		digit := byte(number%10) + '0'

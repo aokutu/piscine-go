@@ -6,6 +6,13 @@ func PrintNbr(n int) {
 	digits := []byte{}
 	number := n
 
+	if n == -9223372036854775808 {
+		for _, r := range "-9223372036854775808" {
+			z01.PrintRune(r)
+		}
+	
+	}
+
 	if number <= 0 {
 		z01.PrintRune('-')
 		number = number * -1

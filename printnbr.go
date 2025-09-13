@@ -17,6 +17,6 @@ func PrintNbr(n int) {
 	}
 
 	for _, ch2 := range digits {
-		z01.PrintRune(ch2 - '0')
+		z01.PrintRune(rune(ch2))
 	}
 }

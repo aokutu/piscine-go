@@ -10,7 +10,7 @@ func PrintNbr(n int) {
 		for _, r := range "-9223372036854775808" {
 			z01.PrintRune(r)
 		}
-	
+
 	}
 
 	if number <= 0 {

@@ -6,5 +6,4 @@ func IterativeFactorial(nb int) int {
 		x = x * i
 	}
 	return x
-
 }

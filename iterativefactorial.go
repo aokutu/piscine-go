@@ -1,7 +1,7 @@
 package piscine
 
 func IterativeFactorial(nb int) int {
-	x := nb
+	x := 1
 	for i := nb; i >= 1; i-- {
 		x = x * i
 	}

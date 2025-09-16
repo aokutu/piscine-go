@@ -8,5 +8,4 @@ func NRune(s string, n int) rune {
 	}
 	srune := []rune(s)
 	return srune[n]
-
 }

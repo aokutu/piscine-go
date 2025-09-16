@@ -3,7 +3,6 @@ package piscine
 func FindNextPrime(nb int) int {
 	var b int
 	//////////////////////
-	
 	isprime := true
 	for a := 2; a*a <= nb; a++ {
 		if nb%a == 0 {
@@ -16,7 +15,6 @@ func FindNextPrime(nb int) int {
 		b = nb + 1
 	}
 	//////////////////////
-
 	if b <= 0 || b == 1 {
 		return 0
 	}

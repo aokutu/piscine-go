@@ -2,7 +2,7 @@ package piscine
 
 func NRune(s string, n int) rune {
 	srune := []rune(s)
-	if n < 0 {
+	if n < 1 {
 		return 0
 	} else if n > len(srune) {
 		return 0

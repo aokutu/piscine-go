@@ -8,7 +8,6 @@ func Index(s string, toFind string) int {
 		if s[a:a+len(toFind)] == toFind {
 			return a
 		}
-		//fmt.Println(toFind)
 	}
 	return -1
 }

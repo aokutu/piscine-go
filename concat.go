@@ -1,6 +1,4 @@
-package main
-
-import "fmt"
+package piscine
 
 func main() {
 	fmt.Println(Concat("THEXEE", "EE"))

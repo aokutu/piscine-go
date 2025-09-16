@@ -3,5 +3,5 @@ package piscine
 
 func FirstRune(s string) rune {
 srune :=[]rune(s)
-  z01.PrintRune(srune[0])
+return srune[0]
 }

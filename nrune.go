@@ -1,4 +1,5 @@
 package piscine
+
 func NRune(s string, n int) rune {
 	if s == "" {
 		ch := '0'
@@ -8,5 +9,5 @@ func NRune(s string, n int) rune {
 
 	srune := []rune(s)
 	return srune[n]
-
+	
 }

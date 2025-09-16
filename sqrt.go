@@ -6,7 +6,6 @@ func Sqrt(nb int) int {
 			return a
 			break
 		}
-	
 	}
 	return 0
 }

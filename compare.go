@@ -8,11 +8,11 @@ func Compare(a, b string) int {
   }
 
   if   a > b {
-    x = -1
+    x = 1
   }
 
   if b > a {
-    x = 1 
+    x = -1 
   }
 
   return x

@@ -31,5 +31,4 @@ func FindNextPrime(nb int) int {
 		}
 		b++
 	}
-
 }

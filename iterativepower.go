@@ -1,4 +1,4 @@
-package piscine 
+package piscine
 
 func IterativePower(nb int, power int) int {
 	for x := 1; x <= power; x++ {

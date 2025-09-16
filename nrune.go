@@ -7,5 +7,6 @@ func NRune(s string, n int) rune {
 		var r rune = ch
 		return r
 	}
+	fmt.Println(string(srune[n-1]))
 	return srune[n+1]
 }

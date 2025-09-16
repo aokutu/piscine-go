@@ -1,7 +1,6 @@
 package pscine
 
 func Fibonacci(index int) int {
-
 	if index == 0 {
 		return 0
 	}

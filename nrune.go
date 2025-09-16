@@ -7,5 +7,5 @@ func NRune(s string, n int) rune {
 		return r
 	}
 	srune := []rune(s)
-	return srune[n]
+	return srune[n +1]
 }

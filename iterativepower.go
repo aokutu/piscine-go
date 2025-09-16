@@ -4,9 +4,9 @@ func IterativePower(nb int, power int) int {
 	if power <= 0 {
 		return 0
 	}
+	pow := 1
 	for x := 1; x <= power; x++ {
-		nb *= nb
+		pow *= nb
 	}
-
-	return nb
+	return pow
 }

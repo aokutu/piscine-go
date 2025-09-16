@@ -5,8 +5,9 @@ func IterativePower(nb int, power int) int {
 		nb *= nb
 	}
 
-	if nb <0 {
+	if nb < 0 {
 		return 0
 	}
 	return nb
+
 }

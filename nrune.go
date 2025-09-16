@@ -6,7 +6,7 @@ func NRune(s string, n int) rune {
 		var r rune = ch
 		return r
 	}
-srune := []rune(s)
-return srune[n]
+	srune := []rune(s)
+	return srune[n]
 
 }

@@ -1,5 +1,5 @@
 package piscine
-
+//test
 func NRune(s string, n int) rune {
 	if s == "" {
 		ch := '0'

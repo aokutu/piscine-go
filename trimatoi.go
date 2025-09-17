@@ -1,23 +1,23 @@
 package piscine
 
 func TrimAtoi(s string) int {
-	s2 := ""
-	for a := 0; a <= len(s)-1; a++ {
-		if (s[a] >= '0' && s[a] <= '9') || (s[0] == '-') || (s[0] == '+') {
-			s2 = s2 + string(s[a])
+	sliceS := []rune(s)
+	index := []int{}
+	t := 1
+	var n int
+	for i, char := range s {
+		if char >= '0' && char <= '9' {
+			index = append(index, i)
+		}
+		if len(index) == 0 && char == '-' {
+			t = -1
 		}
 	}
-
-	x := []byte(s2)
-	var n int
-	start := 0
-	sign := 1
-	if len(x) > 0 && x[0] == '-' {
-		start = 1
-		sign = -1
+	if len(index) == 0 {
+		return 0
 	}
-	for a := start; a <= len(x)-1; a++ {
-		n = n*10 + int(x[a]-'0')
+	for i := 0; i < len(index); i++ {
+		n = n*10 + int(sliceS[index[i]]-'0')
 	}
-	return n * sign
+	return n * t
 }

@@ -13,12 +13,9 @@ func PrintNbrInOrder(n int) {
 			if nslice[b] > nslice[b+1] {
 				nslice[b], nslice[b+1] = nslice[b+1], nslice[b]
 			}
-
 		}
-
 	}
 	for _, ch := range nslice {
 		z01.PrintRune(ch)
 	}
-
 }

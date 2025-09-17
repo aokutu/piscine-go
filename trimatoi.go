@@ -14,4 +14,5 @@ func TrimAtoi(s string) int {
 		n = n*10 + int(x[a]-'0')
 	}
 	return n * sign
+
 }

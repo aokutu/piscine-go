@@ -5,7 +5,7 @@ import "github.com/01-edu/z01"
 func PrintNbrInOrder(n int) {
 	nslice := []int{}
 
-	for n > 0 {
+	for n >= 0 {
 		nslice = append(nslice, n%10)
 		n /= 10
 	}

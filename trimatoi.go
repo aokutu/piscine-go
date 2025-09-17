@@ -5,7 +5,7 @@ func TrimAtoi(s string) int {
 	var n int
 	start := 0
 	sign := 1
-	if x[0] == '-' {
+	if len(x) > 0 && x[0] == '-' {
 		start = 1
 		sign = -1
 	}

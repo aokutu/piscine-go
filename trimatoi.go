@@ -1,7 +1,7 @@
 package piscine
 
 func TrimAtoi(s string) int {
-	x := []byte(num)
+	x := []byte(s)
 	var n int
 	start := 0
 	sign := 1

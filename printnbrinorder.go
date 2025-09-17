@@ -4,8 +4,8 @@ import "github.com/01-edu/z01"
 
 func PrintNbrInOrder(n int) {
 	nslice := []int{}
-    if n == 0 {
-		nslice =append(nslice,0)
+	if n == 0 {
+		nslice =append(nslice, 0)
 	}
 	for n > 0 {
 		nslice = append(nslice, n%10)

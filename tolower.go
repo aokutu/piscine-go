@@ -10,5 +10,4 @@ func ToLower(s string) string {
 		}
 	}
 	return newstr
-	
 }

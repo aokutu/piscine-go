@@ -5,8 +5,10 @@ func ToLower(s string) string {
 	for _, ch := range s {
 		if ch >= 'A' && ch <= 'Z' {
 			newstr = newstr + string(ch+32)
-		}
-		newstr = newstr + string(ch)
+		} else if !(ch >= 'A' && ch <= 'Z') {
+			newstr = newstr + string(ch)
+		} 
+		
 	}
 	return newstr
 }

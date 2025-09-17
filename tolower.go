@@ -8,7 +8,6 @@ func ToLower(s string) string {
 		} else if !(ch >= 'A' && ch <= 'Z') {
 			newstr = newstr + string(ch)
 		} 
-		
 	}
 	return newstr
 }

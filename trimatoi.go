@@ -1,10 +1,10 @@
 package piscine
 
 func TrimAtoi(s string) int {
-	s2 :=""
-	for a:=0;a <=len(s) -1 ; a++ {
-		if ((s[a] >='0' && s[a] <= '9') || (s[a] =='-') || (s[a] =='+') ) {
-			s2 =s2 + string(s[a])
+	s2 := ""
+	for a := 0; a <= len(s)-1; a++ {
+		if (s[a] >= '0' && s[a] <= '9') || (s[a] == '-') || (s[a] == '+') {
+			s2 = s2 + string(s[a])
 		}
 	}
 

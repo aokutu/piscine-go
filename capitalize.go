@@ -12,7 +12,7 @@ func Capitalize(s string) string {
 			} else {
 				newstring += string(s[i])
 			}
-		} else if s[i-1] == ' ' && s[i] >= 'a' && s[i] <= 'z' {
+		} else if ( !(s[i-1] >= 'a' && s[i-1] <= 'z' ) && (s[i] >= 'a' && s[i] <= 'z')) {
 			// Capitalize letter after space
 			newstring += string(s[i] - 32)
 		} else {

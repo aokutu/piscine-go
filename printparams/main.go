@@ -7,11 +7,11 @@ import (
 )
 
 func main() {
-	data := []rune(os.Args[1:])
-	data = data[2:]
-
+	data := os.Args[1:]
 	for _, ch := range data {
-		z01.PrintRune(ch)
+		for _, ch2 := range ch {
+			z01.PrintRune(ch)
+		}
+		z01.PrintRune('\n')
 	}
-	z01.PrintRune('\n')
 }

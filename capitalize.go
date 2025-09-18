@@ -1,8 +1,6 @@
 // Empty file
 package piscine 
 
-package piscine
-
 func Capitalize(s string) string {
 	newstring := ""
 

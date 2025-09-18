@@ -8,7 +8,9 @@ import (
 
 func main() {
 	data := os.Args[0]
-	for _, ch := range data {
-		z01.PrintRune(ch)
+	for i, ch := range data {
+		if i > 1 {
+			z01.PrintRune(ch)
+		}
 	}
 }

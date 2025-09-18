@@ -5,6 +5,8 @@ func Capitalize(s string) string {
 	newstring := ""
 
 	for i := 0; i < len(s); i++ {
+			//isLower := s[i] >= 'a' && s[i] <= 'z'
+			//	isUpper := s[i] >= 'A' && s[i] <= 'A'
 		if i == 0 {
 			// Capitalize first letter if lowercase
 			if s[i] >= 'a' && s[i] <= 'z' {

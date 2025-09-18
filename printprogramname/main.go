@@ -7,5 +7,8 @@ import (
 )
 
 func main() {
-	z01.PrintRune(os.Args[0])
+	data := os.Args[0]
+	for a:= 0; a <= len(data)-1; a++ {
+		z01.PrintRune(os.Args[a])
+	}
 }

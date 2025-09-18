@@ -2,22 +2,24 @@
 package piscine 
 
 func Capitalize(s string) string {
-	sliceS := []rune(s)
-	capitalizeNext := true
-	for i := 0; i < len(sliceS); i++ {
-		if sliceS[i] <= 'Z' && sliceS[i] >= 'A' {
-			sliceS[i] += 32 // make all lower case
-		}
-	}
-	for i := 0; i < len(sliceS); i++ {
-		if sliceS[i] <= 'z' && sliceS[i] >= 'a' && capitalizeNext {
-			sliceS[i] -= 32
-			capitalizeNext = false
-		} else if (sliceS[i] >= 'a' && sliceS[i] <= 'z') || (sliceS[i] >= '1' && sliceS[i] <= '9') {
-			capitalizeNext = false
+	newstring := ""
+
+	for i := 0; i < len(s); i++ {
+		if i == 0 {
+			// Capitalize first letter if lowercase
+			if s[i] >= 'a' && s[i] <= 'z' {
+				newstring += string(s[i] - 32)
+			} else {
+				newstring += string(s[i])
+			}
+		} else if s[i-1] == ' ' && s[i] >= 'a' && s[i] <= 'z' {
+			// Capitalize letter after space
+			newstring += string(s[i] - 32)
 		} else {
-			capitalizeNext = true // if the current character is not 'A' to 'Z' nor 'a' to 'z' nor '0' to '9' capitalize the next
+			// Add character as is
+			newstring += string(s[i])
 		}
 	}
-	return string(sliceS)
+
+	return newstring
 }

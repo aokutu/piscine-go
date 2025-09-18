@@ -5,23 +5,29 @@ func Capitalize(s string) string {
 	newstring := ""
 
 	for i := 0; i < len(s); i++ {
-			//isLower := s[i] >= 'a' && s[i] <= 'z'
-			//	isUpper := s[i] >= 'A' && s[i] <= 'A'
+		ch := s[i]
+
 		if i == 0 {
-			// Capitalize first letter if lowercase
-			if s[i] >= 'a' && s[i] <= 'z' {
-				newstring += string(s[i] - 32)
+			// Capitalize first letter
+			if ch >= 'a' && ch <= 'z' {
+				newstring += string(ch - 32)
 			} else {
-				newstring += string(s[i])
+				newstring += string(ch)
 			}
-		} else if ( (!(s[i-1] >= 'a' && s[i-1] <= 'z' )  || !(s[i-1] >= 'A' && s[i-1] <= 'z' ) ) && (s[i] >= 'a' && s[i] <= 'z')) {
-			// Capitalize letter after space
-			newstring += string(s[i] - 32)
+		} else if !isAlphaNum(s[i-1]) && ch >= 'a' && ch <= 'z' {
+			// If previous is not a letter or digit, and current is lowercase
+			newstring += string(ch - 32)
 		} else {
-			// Add character as is
-			newstring += string(s[i])
+			newstring += string(ch)
 		}
 	}
 
 	return newstring
+}
+
+// Helper function to check if a character is a letter or digit
+func isAlphaNum(c byte) bool {
+	return (c >= 'a' && c <= 'z') ||
+		(c >= 'A' && c <= 'Z') ||
+		(c >= '0' && c <= '9')
 }

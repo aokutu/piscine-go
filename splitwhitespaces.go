@@ -12,6 +12,5 @@ func SplitWhiteSpaces(s string) []string {
 		}
 	}
 	output = append(output, string(s[start:]))
-	
 	return output
 }

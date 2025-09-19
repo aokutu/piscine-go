@@ -1,8 +1,9 @@
 package piscine
 
 func MakeRange(min, max int) []int {
-	if min > max {
-		return nil
+	var number []int
+	if min >= max {
+		return number
 	}
 	size := max - min
 	numbers := make([]int, size)

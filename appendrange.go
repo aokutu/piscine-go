@@ -1,7 +1,6 @@
 package piscine
 
 func AppendRange(min, max int) []int {
-
 	numbers := []int{}
 
 	if min >= max {
@@ -11,5 +10,4 @@ func AppendRange(min, max int) []int {
 		numbers = append(numbers, a)
 	}
 	return numbers
-
 }

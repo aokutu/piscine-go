@@ -1,7 +1,7 @@
 package piscine
 
 func MakeRange(min, max int) map[int]int {
-	var number []int
+	var numbers []int
 	if min > max {
 		return numbers
 	}

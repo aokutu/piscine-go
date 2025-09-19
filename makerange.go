@@ -1,6 +1,6 @@
 package piscine
 
-func MakeRange(min, max int) map[int]int {
+func MakeRange(min, max int) []int {
 	var numbers []int
 	if min > max {
 		return numbers

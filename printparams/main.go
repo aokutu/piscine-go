@@ -1,5 +1,4 @@
 package main
-
 import (
 	"os"
 
@@ -14,5 +13,6 @@ func main() {
 		}
 		z01.PrintRune('\n')
 	}
-	
+
 }
+

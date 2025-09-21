@@ -8,6 +8,7 @@ import (
 
 const (
 	EvenMsg = "I have an even number of arguments"
+	
 	OddMsg 	= "I have an odd number of arguments"
 )
 

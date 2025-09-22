@@ -8,8 +8,13 @@ import (
 
 func main() {
 	filename := os.Args[1:]
-	if len(filename) > 2 {
-		fmt.Print("Too many arguments")
+	if len(os.Args) < 2 {
+		fmt.Println("File name missing")
+		return
+	}
+
+	if len(os.Args) > 2 {
+		fmt.Println("Too many arguments")
 		return
 	}
 

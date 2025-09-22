@@ -7,8 +7,6 @@ import (
 )
 
 func main() {
-	// Open the file
-	
 	file, err := os.Open("main.go") // Replace with your file name
 	if err != nil {
 		fmt.Println("File name missing:", err)

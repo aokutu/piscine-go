@@ -8,9 +8,10 @@ import (
 
 func main() {
 	// Open the file
+	
 	file, err := os.Open("main.go") // Replace with your file name
 	if err != nil {
-		fmt.Println("Error opening file:", err)
+		fmt.Println("File name missing:", err)
 		return
 	}
 	defer file.Close()
@@ -24,4 +25,8 @@ func main() {
 
 	// Print the content to the terminal
 	fmt.Println(string(content))
+}
+
+func readfile() {
+	
 }

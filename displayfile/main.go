@@ -33,7 +33,7 @@ func main() {
 	}
 
 	// Print the content to the terminal
-	fmt.Println(string(content))
+	fmt.Print(string(content))
 }
 
 func readfile() {

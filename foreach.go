@@ -1,7 +1,7 @@
 // piscine/foreach.go
 package piscine
 
-import "fmt"
+import "github.com/01-edu/z01"
 
 func ForEach(f func(int), a []int) {
 	for _, v := range a {
@@ -10,5 +10,5 @@ func ForEach(f func(int), a []int) {
 }
 
 func PrintNbr(n int) {
-	fmt.Print(n) // Print without newline
+	z01.PrintRune(n) // Print without newline
 }

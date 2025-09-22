@@ -8,7 +8,13 @@ import (
 
 func main() {
 	filename := os.Args[1:]
-	file, err := os.Open(filename) // Replace with your file name
+	if len(filename) > 2 {
+	fmt.Print("Too many arguments")
+	return 
+	}
+	
+	filex := os.Args[1]
+	file, err := os.Open(filex) // Replace with your file name
 	if err != nil {
 		fmt.Println("File name missing")
 		return

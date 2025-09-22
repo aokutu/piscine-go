@@ -24,15 +24,18 @@ func printNumber(n int) {
 		n = -n
 	}
 
-	var digits []rune
+	// Manually handle digits without using append or slices
+	var numDigits [10]rune // Array to store digits (max 10 digits for an integer)
+	i := 0
 	for n > 0 {
-		digits = append(digits, rune(n%10)+'0')
+		numDigits[i] = rune(n%10) + '0'
 		n /= 10
+		i++
 	}
 
-	// Digits are in reverse order, so print in reverse
-	for i := len(digits) - 1; i >= 0; i-- {
-		z01.PrintRune(digits[i])
+	// Print digits in reverse order
+	for j := i - 1; j >= 0; j-- {
+		z01.PrintRune(numDigits[j])
 	}
 }
 
@@ -40,6 +43,7 @@ func main() {
 	points := &point{}
 	setPoint(points)
 
+	// Reduce print calls for efficiency
 	z01.PrintRune('x')
 	z01.PrintRune(' ')
 	z01.PrintRune('=')

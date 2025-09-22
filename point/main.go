@@ -12,34 +12,6 @@ func setPoint(ptr *point) {
 	ptr.y = 21
 }
 
-// Print an integer without using fmt.Printf or any disallowed operations
-func printInt(n int) {
-	if n == 0 {
-		z01.PrintRune('0')
-		return
-	}
-
-	// Handle negative numbers
-	if n < 0 {
-		z01.PrintRune('-')
-		n = -n
-	}
-
-	// Convert integer to string manually (handle digits)
-	var digits [10]rune // Max 10 digits
-	i := 0
-	for n > 0 {
-		digits[i] = rune(n%10) + '0'
-		n /= 10
-		i++
-	}
-
-	// Print digits in reverse order
-	for j := i - 1; j >= 0; j-- {
-		z01.PrintRune(digits[j])
-	}
-}
-
 func main() {
 	points := &point{}
 	setPoint(points)
@@ -50,8 +22,31 @@ func main() {
 	z01.PrintRune('=')
 	z01.PrintRune(' ')
 
-	// Print x value
-	printInt(points.x)
+	// Manually handle printing x without rune or fmt
+	// Convert the number to its character representation
+	if points.x == 0 {
+		z01.PrintRune('0')
+	} else {
+		if points.x < 0 {
+			z01.PrintRune('-')
+			points.x = -points.x
+		}
+
+		// Handle digits manually
+		num := points.x
+		digits := [10]rune{}
+		i := 0
+		for num > 0 {
+			digits[i] = rune(num%10) + '0' // Convert the number to a character
+			num /= 10
+			i++
+		}
+
+		// Print digits in reverse order
+		for j := i - 1; j >= 0; j-- {
+			z01.PrintRune(digits[j])
+		}
+	}
 
 	// Print ", y = "
 	z01.PrintRune(',')
@@ -61,8 +56,31 @@ func main() {
 	z01.PrintRune('=')
 	z01.PrintRune(' ')
 
-	// Print y value
-	printInt(points.y)
+	// Manually handle printing y without rune or fmt
+	// Convert the number to its character representation
+	if points.y == 0 {
+		z01.PrintRune('0')
+	} else {
+		if points.y < 0 {
+			z01.PrintRune('-')
+			points.y = -points.y
+		}
+
+		// Handle digits manually
+		num := points.y
+		digits := [10]rune{}
+		i := 0
+		for num > 0 {
+			digits[i] = rune(num%10) + '0' // Convert the number to a character
+			num /= 10
+			i++
+		}
+
+		// Print digits in reverse order
+		for j := i - 1; j >= 0; j-- {
+			z01.PrintRune(digits[j])
+		}
+	}
 
 	// Print newline
 	z01.PrintRune('\n')

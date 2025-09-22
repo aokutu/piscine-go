@@ -9,10 +9,10 @@ import (
 func main() {
 	filename := os.Args[1:]
 	if len(filename) > 2 {
-	fmt.Print("Too many arguments")
-	return 
+		fmt.Print("Too many arguments")
+		return
 	}
-	
+
 	filex := os.Args[1]
 	file, err := os.Open(filex) // Replace with your file name
 	if err != nil {

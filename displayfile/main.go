@@ -9,7 +9,7 @@ import (
 func main() {
 	file, err := os.Open("main.go") // Replace with your file name
 	if err != nil {
-		fmt.Println("File name missing:", err)
+		fmt.Println("File name missing:")
 		return
 	}
 	defer file.Close()
@@ -17,7 +17,7 @@ func main() {
 	// Read the content of the file
 	content, err := io.ReadAll(file)
 	if err != nil {
-		fmt.Println("Error reading file:", err)
+		fmt.Println("Error reading file:")
 		return
 	}
 

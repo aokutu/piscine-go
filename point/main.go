@@ -37,7 +37,7 @@ func main() {
 		numDigits := [10]byte{} // Array to store digits (max 10 digits)
 		i := 0
 		for points.x > 0 {
-			numDigits[i] = byte(points.x % 10) + '0' // Store digits as bytes (ASCII)
+			numDigits[i] = byte(points.x%10) + '0' // Store digits as bytes (ASCII)
 			points.x /= 10
 			i++
 		}
@@ -70,7 +70,7 @@ func main() {
 		numDigits := [10]byte{} // Array to store digits (max 10 digits)
 		i := 0
 		for points.y > 0 {
-			numDigits[i] = byte(points.y % 10) + '0' // Store digits as bytes (ASCII)
+			numDigits[i] = byte(points.y%10) + '0' // Store digits as bytes (ASCII)
 			points.y /= 10
 			i++
 		}

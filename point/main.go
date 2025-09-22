@@ -16,35 +16,35 @@ func main() {
 	points := &point{}
 	setPoint(points)
 
-	// Print "x = "
+	// Directly outputting the string using z01.PrintRune
 	z01.PrintRune('x')
 	z01.PrintRune(' ')
 	z01.PrintRune('=')
 	z01.PrintRune(' ')
 
-	// Manually handle printing x without rune or fmt
-	// Convert the number to its character representation
+	// Handle x manually without using rune or fmt
+	// We need to output the digits of x directly
 	if points.x == 0 {
 		z01.PrintRune('0')
 	} else {
+		// Handle negative numbers manually
 		if points.x < 0 {
 			z01.PrintRune('-')
 			points.x = -points.x
 		}
 
-		// Handle digits manually
+		// Print digits
+		// Start with the most significant digit
 		num := points.x
-		digits := [10]rune{}
-		i := 0
+		digits := []int{}
 		for num > 0 {
-			digits[i] = rune(num%10) + '0' // Convert the number to a character
+			digits = append([]int{num % 10}, digits...) // Prepend the digit
 			num /= 10
-			i++
 		}
 
-		// Print digits in reverse order
-		for j := i - 1; j >= 0; j-- {
-			z01.PrintRune(digits[j])
+		// Print all digits
+		for _, digit := range digits {
+			z01.PrintRune('0' + rune(digit)) // Convert digit to character
 		}
 	}
 
@@ -56,32 +56,31 @@ func main() {
 	z01.PrintRune('=')
 	z01.PrintRune(' ')
 
-	// Manually handle printing y without rune or fmt
-	// Convert the number to its character representation
+	// Handle y manually without using rune or fmt
+	// We need to output the digits of y directly
 	if points.y == 0 {
 		z01.PrintRune('0')
 	} else {
+		// Handle negative numbers manually
 		if points.y < 0 {
 			z01.PrintRune('-')
 			points.y = -points.y
 		}
 
-		// Handle digits manually
+		// Print digits
 		num := points.y
-		digits := [10]rune{}
-		i := 0
+		digits := []int{}
 		for num > 0 {
-			digits[i] = rune(num%10) + '0' // Convert the number to a character
+			digits = append([]int{num % 10}, digits...) // Prepend the digit
 			num /= 10
-			i++
 		}
 
-		// Print digits in reverse order
-		for j := i - 1; j >= 0; j-- {
-			z01.PrintRune(digits[j])
+		// Print all digits
+		for _, digit := range digits {
+			z01.PrintRune('0' + rune(digit)) // Convert digit to character
 		}
 	}
 
-	// Print newline
+	// Finally, print newline
 	z01.PrintRune('\n')
 }

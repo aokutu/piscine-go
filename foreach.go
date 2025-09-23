@@ -9,6 +9,3 @@ func ForEach(f func(int), a []int) {
 	}
 }
 
-func PrintNbr(n int) {
-	z01.PrintRune(n) // Print without newline
-}

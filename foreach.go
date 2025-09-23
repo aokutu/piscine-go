@@ -1,7 +1,5 @@
 // piscine/foreach.go
-package main
-
-import "github.com/01-edu/z01"
+package piscine
 
 func main() {}
 

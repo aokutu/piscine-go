@@ -1,10 +1,4 @@
-package mpiscine
-
-import "fmt"
-
-func main() {
-	fmt.Print(StringToIntSlice("ABC"))
-}
+package piscine
 
 func StringToIntSlice(str string) []int {
 	var intvalue []int

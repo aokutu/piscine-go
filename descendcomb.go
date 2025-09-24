@@ -1,0 +1,6 @@
+package piscine
+
+func DescendComb() {
+
+}
+

@@ -66,7 +66,7 @@ func main() {
 		res = a * b
 	} else if op == "/" {
 		if b == 0 {
-			return 
+			return
 		}
 		res = a / b
 	} else if op == "%" {

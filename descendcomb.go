@@ -1,5 +1,7 @@
 package piscine
 
+import "fmt"
+
 func DescendComb() {
 	for a := 99; a >= 0; a-- {
 		for b := 98; b >= 0; b-- {

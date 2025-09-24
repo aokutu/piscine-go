@@ -72,7 +72,7 @@ func main() {
 		res = a / b
 	} else if op == "%" {
 		if b == 0 {
-			os.Stdout.WriteString("No Modulus by 0\n")
+			os.Stdout.WriteString("No modulo by 0\n")
 			return
 		}
 		res = a % b

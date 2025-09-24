@@ -8,4 +8,3 @@ func isSortedBy1(a, b int) int {
 	}
 	return 0
 }
-

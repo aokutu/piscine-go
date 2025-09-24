@@ -5,14 +5,16 @@ func Rot14(s string) string {
  newstring :=""
   stringrune:=[]rune(s)
   for _,ch:= range stringrune {
-    if ch >='a' || ch  <='z' {
-      
-      newstring =newstring + string('a' + (ch - 'a' + 14) % 26)
+    if ch >='A' || ch <= 'Z' {
+      newchar := ((ch - 'A' + 14) % 26) + 'Z'
+      newstring =newstring +string(newchar)
+      continue
     }
 
-    if ch >='A' || ch  <='Z' {
-      
-      newstring =newstring + string('A' + (ch - 'A' + 14) % 26)
+     if ch >='a' || ch <= 'z' {
+       newchar := ((ch - 'a' + 14) % 26) + 'z'
+      newstring =newstring +string(newchar)
+       continue
     }
     
   }

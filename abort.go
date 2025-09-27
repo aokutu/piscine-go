@@ -1,7 +1,5 @@
 package piscine
 
-import "fmt"
-
 func Abort(a, b, c, d, e int) int {
 	var newslice []int
 	newslice = append(newslice, 2, 3, 8, 5, 7)

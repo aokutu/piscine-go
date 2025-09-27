@@ -1,5 +1,3 @@
-// You can edit this code!
-// Click here and start typing.
 package piscine
 
 func LoafOfBread(str string) string {
@@ -11,22 +9,15 @@ func LoafOfBread(str string) string {
 		}
 	}
 
-	// Step 2: Build result with space after every 5 letters
+	// Step 2: Add 5-letter groups only
 	result := ""
-	count := 0
-	for i := 0; i < len(letters); i++ {
-		result += string(letters[i])
-		count++
-		if count == 5 {
-			// Add space only if there are more letters after this group
-			if i != len(letters)-1 {
-				result += " "
-			}
-			count = 0
+	for i := 0; i+5 <= len(letters); i += 5 {
+		result += letters[i : i+5]
+		if i+5 < len(letters) {
+			result += " "
 		}
 	}
 
-	// Step 3: End with newline
 	result += "\n"
 	return result
 }

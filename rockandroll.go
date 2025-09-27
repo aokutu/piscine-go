@@ -17,7 +17,7 @@ func RockAndRoll(n int) string {
 		results = "error: number is negative\n"
 	}
 	if results == "" {
-		results = "error: non divisible"
+		results = "error: non divisible\n"
 	}
 
 	return results

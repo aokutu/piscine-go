@@ -12,9 +12,11 @@ func DescendComb() {
 					z01.PrintRune(',')
 					z01.PrintRune(' ')
 				}
-				z01.PrintRune(a)
+				z01.PrintRune(rune(a/10 + '0'))
+				z01.PrintRune(rune(a%10 + '0'))
 				z01.PrintRune(' ')
-				z01.PrintRune(b)
+				z01.PrintRune(rune(b/10 + '0'))
+				z01.PrintRune(rune(b%10 + '0'))
 				first = false
 			}
 		}

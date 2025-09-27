@@ -21,5 +21,4 @@ func RockAndRoll(n int) string {
 	}
 
 	return results
-
 }

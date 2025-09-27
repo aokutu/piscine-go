@@ -1,6 +1,7 @@
 package piscine
 
 import "github.com/01-edu/z01"
+
 func DescendComb() {
 	for a := 99; a >= 10; a-- {
 		for b := a - 1; b >= 10; b-- {

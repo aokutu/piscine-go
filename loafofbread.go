@@ -1,28 +1,22 @@
+// You can edit this code!
+// Click here and start typing.
 package piscine
 
 func LoafOfBread(str string) string {
-	// Step 1: Extract letters only
-	letters := ""
-	for i := 0; i < len(str); i++ {
-		if (str[i] >= 'a' && str[i] <= 'z') || (str[i] >= 'A' && str[i] <= 'Z') {
-			letters += string(str[i])
+	newstring := ""
+	for a := 0; a <= len(str)-1; a++ {
+		if (str[a] >= 'a' && str[a] <= 'z') || (str[a] >= 'A' && str[a] <= 'Z') {
+			if (a+1)%6 == 0 {
+				newstring = newstring + " "
+			} else {
+				newstring = newstring + string(str[a])
+			}
+		}
+
+		if str[a] == ' ' {
+			a = a + 1
 		}
 	}
-
-	// Step 2: Group letters in groups of 5, include last incomplete group
-	result := ""
-	for i := 0; i < len(letters); i += 5 {
-		end := i + 5
-		if end > len(letters) {
-			end = len(letters)
-		}
-		result += letters[i:end]
-		if end < len(letters) {
-			result += " "
-		}
-	}
-
-	// Step 3: Add newline
-	result += "\n"
-	return result
+	newstring = newstring + "\n"
+	return newstring
 }

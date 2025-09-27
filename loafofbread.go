@@ -1,27 +1,28 @@
 package piscine
 
 func LoafOfBread(str string) string {
-	result := ""
-	letterCount := 0
+	onlyLetters := ""
 
+	// Step 1: Build a string with letters only
 	for i := 0; i < len(str); i++ {
 		ch := str[i]
-
 		if (ch >= 'a' && ch <= 'z') || (ch >= 'A' && ch <= 'Z') {
-			result += string(ch)
-			letterCount++
-
-			if letterCount%5 == 0 {
-				result += " "
-			}
+			onlyLetters += string(ch)
 		}
 	}
 
-	if len(result) > 0 && result[len(result)-1] == ' ' {
-		// optional: remove trailing space
-		result = result[:len(result)-1]
+	result := ""
+	for i := 0; i+5 <= len(onlyLetters); i += 5 {
+		// Append the 5-letter group
+		result += onlyLetters[i : i+5]
+
+		// Add space if there's another full group after this
+		if i+5 < len(onlyLetters) {
+			result += " "
+		}
 	}
 
+	// Always end with newline
 	result += "\n"
 	return result
 }

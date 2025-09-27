@@ -13,6 +13,6 @@ func LoafOfBread(str string) string {
 			}
 		}
 	}
-	newstring =newstring + "\n"
+	newstring = newstring + "\n"
 	return newstring
 }

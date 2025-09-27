@@ -1,22 +1,27 @@
-// You can edit this code!
-// Click here and start typing.
 package piscine
 
 func LoafOfBread(str string) string {
-	newstring := ""
-	for a := 0; a <= len(str)-1; a++ {
-		if (str[a] >= 'a' && str[a] <= 'z') || (str[a] >= 'A' && str[a] <= 'Z') {
-			if (a+1)%6 == 0 {
-				newstring = newstring + " "
-			} else {
-				newstring = newstring + string(str[a])
+	result := ""
+	letterCount := 0
+
+	for i := 0; i < len(str); i++ {
+		ch := str[i]
+
+		if (ch >= 'a' && ch <= 'z') || (ch >= 'A' && ch <= 'Z') {
+			result += string(ch)
+			letterCount++
+
+			if letterCount%5 == 0 {
+				result += " "
 			}
 		}
-
-		if str[a] == ' ' {
-			a = a + 1
-		}
 	}
-	newstring = newstring + "\n"
-	return newstring
+
+	if len(result) > 0 && result[len(result)-1] == ' ' {
+		// optional: remove trailing space
+		result = result[:len(result)-1]
+	}
+
+	result += "\n"
+	return result
 }

@@ -13,7 +13,7 @@ func LoafOfBread(str string) string {
 			}
 		}
 
-		if  str[a] == ' ' {
+		if str[a] == ' ' {
 			a = a + 1
 		}
 	}

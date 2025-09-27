@@ -12,6 +12,10 @@ func LoafOfBread(str string) string {
 				newstring = newstring + string(str[a])
 			}
 		}
+
+		if str[a] == ' ' {
+			a = a + 1
+		}
 	}
 	newstring = newstring + "\n"
 	return newstring

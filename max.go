@@ -10,7 +10,5 @@ for b := 0; b < len(a)-1; b++ {
         }
     }
 }
-
-
   return a[len(a)-1]
 }

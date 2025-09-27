@@ -30,4 +30,3 @@ func LoafOfBread(str string) string {
 	result += "\n"
 	return result
 }
-

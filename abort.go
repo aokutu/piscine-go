@@ -11,6 +11,5 @@ func Abort(a, b, c, d, e int) int {
 			}
 		}
 	}
-	fmt.Print(newslice)
 	return int(newslice[2])
 }

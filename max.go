@@ -11,4 +11,3 @@ func Max(a []int) int {
 	}
 	return a[len(a)-1]
 }
-

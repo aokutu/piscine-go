@@ -10,8 +10,6 @@ func LoafOfBread(str string) string {
 		} else {
 			newstring = newstring + string(str[a])
 		}
-
 	}
 	return newstring
-
 }

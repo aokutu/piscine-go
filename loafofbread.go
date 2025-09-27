@@ -2,8 +2,6 @@
 // Click here and start typing.
 package piscine
 
-fpackage piscine
-
 func LoafOfBread(str string) string {
 	// Step 1: Filter letters only
 	letters := ""

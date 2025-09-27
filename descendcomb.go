@@ -1,22 +1,39 @@
-// Click here and start typing.
 package main
 
-import "fmt"
+import "github.com/01-edu/z01"
 
 func main() {
 	DescendComb()
 }
 
 func DescendComb() {
+	for a := 99; a >= 10; a-- {
+		for b := a - 1; b >= 10; b-- {
+			printNumber(a)
+			z01.PrintRune(' ')
+			printNumber(b)
 
-for a :=99 ; a >=0;a--  {
-
-for b := a-1; b <a && b >=0 ;b-- {
-fmt.Print(a,b,",")
+			if !(a == 11 && b == 10) {
+				z01.PrintRune(',')
+				z01.PrintRune(' ')
+			}
+		}
+	}
+	z01.PrintRune('\n')
 }
 
-
- 
-}
-fmt.Print(1)
+func printNumber(n int) {
+	if n == 0 {
+		z01.PrintRune('0')
+		return
+	}
+	if n < 10 {
+		z01.PrintRune(rune(n + '0'))
+		return
+	}
+	// Two-digit number
+	tens := n / 10
+	ones := n % 10
+	z01.PrintRune(rune(tens + '0'))
+	z01.PrintRune(rune(ones + '0'))
 }

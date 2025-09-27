@@ -12,6 +12,8 @@ func FoodDeliveryTime(order string) int {
 
 	if order == "nuggets" {
 		output += 12
+	} else {
+		return 404
 	}
 	return output
 }

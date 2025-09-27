@@ -1,4 +1,4 @@
-package piscine 
+package piscine
 
 func PodiumPosition(podium [][]string) [][]string {
 	for a, b := 0, len(podium)-1; a < b; a, b = a+1, b-1 {

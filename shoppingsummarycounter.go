@@ -2,7 +2,7 @@ package piscine
 
 func ShoppingSummaryCounter(str string) map[string]int {
 	result := make(map[string]int)
-	separator :=" "
+	separator := " "
 	separatorlen := len(separator)
 	start := 0
 	var newslice []string

@@ -1,7 +1,5 @@
 package piscine
 
-import "fmt"
-
 func ShoppingSummaryCounter(str string) map[string]int {
 	result := make(map[string]int)
 	separatorlen := len(separator)

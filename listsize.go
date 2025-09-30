@@ -1,3 +1,4 @@
+// start code
 package piscine
 
 type NodeL struct {

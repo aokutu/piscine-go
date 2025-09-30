@@ -20,4 +20,3 @@ func ListPushFront(l *List, data interface{}) {
 		l.Tail = newNode
 	}
 }
-	

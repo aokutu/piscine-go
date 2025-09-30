@@ -1,16 +1,5 @@
 package piscine
 
-func ListPushFront(l *List, data interface{}) {
-	newNode := &NodeL{
-		Data: data,
-		Next: l.Head,
-	}
-	l.Head = newNode
-	if l.Tail == nil {
-		l.Tail = newNode
-	}
-}
-
 func ListSize(l *List) int {
 	count := 0
 	current := l.Head

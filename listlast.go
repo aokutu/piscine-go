@@ -9,4 +9,4 @@ func ListLast(l *List) interface{} {
 		current = current.Next
 	}
 	return current.Data
-}
+} // final

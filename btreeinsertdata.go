@@ -1,4 +1,4 @@
-package piscine
+package piscinexx
 
 type TreeNode struct {
 	Left, Right, Parent *TreeNode

@@ -1,1 +1,1 @@
-echo "ANDREWokutu"
+echo "ANDREW"

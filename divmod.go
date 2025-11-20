@@ -1,8 +1,9 @@
-package piscine
+package main
 
 func DivMod(a int, b int, div *int, mod *int) {
-	division := a / b
-	remainder := a % b
-	*div = division
-	*mod = remainder
+	div = new(int)
+	mod = new(int)
+
+	*div  = a/b
+	*mod =a%b
 }

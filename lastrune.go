@@ -1,10 +1,10 @@
 // Empty file
-package piscine 
+package piscine
 
 func LastRune(s string) rune {
-srune :=[]rune(s)
-  maxchar:=len(srune) -1 
+	srune := []rune(s)
+	maxchar := len(srune) - 1
 
-  return srune[maxchar]
-  
+	return srune[maxchar]
+
 }

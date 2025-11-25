@@ -6,5 +6,4 @@ func LastRune(s string) rune {
 	maxchar := len(srune) - 1
 
 	return srune[maxchar]
-
 }

@@ -9,7 +9,6 @@ import (
 )
 
 func main() {
-
 	parameters := os.Args[1:]
 	for a := 1; a <= len(parameters)-1; a++ {
 		printdata(parameters[a])

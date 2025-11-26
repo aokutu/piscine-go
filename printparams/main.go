@@ -21,4 +21,3 @@ func printdata(a string) {
 	}
 	z01.PrintRune('\n')
 }
-

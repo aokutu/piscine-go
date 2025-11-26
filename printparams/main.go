@@ -11,17 +11,15 @@ import (
 func main() {
 
 	parameters := os.Args[1:]
-
 	for a := 1; a <= len(parameters)-1; a++ {
 		printdata(parameters[a])
 	}
-
 }
 
 func printdata(a string) {
-
 	for _, ch := range a {
 		z01.PrintRune(ch)
 	}
 	z01.PrintRune('\n')
 }
+

@@ -10,7 +10,7 @@ import (
 
 func main() {
 	parameters := os.Args[1:]
-	for a := 1; a <= len(parameters)-1; a++ {
+	for a := 0; a <= len(parameters)-1; a++ {
 		printdata(parameters[a])
 	}
 }
@@ -21,3 +21,4 @@ func printdata(a string) {
 	}
 	z01.PrintRune('\n')
 }
+

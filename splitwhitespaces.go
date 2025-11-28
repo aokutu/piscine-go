@@ -6,14 +6,14 @@ func SplitWhiteSpaces(s string) []string {
 
 	for a := 0; a < len(s); a++ {
 		if s[a] == ' ' || s[a] == '\n' || s[a] == '\t' {
-			if start < a { // <-- prevents empty strings
+			if start < a { 
 				output = append(output, s[start:a])
 			}
 			start = a + 1
 		}
 	}
 
-	if start < len(s) { // avoid final empty token
+	if start < len(s) { 
 		output = append(output, s[start:])
 	}
 

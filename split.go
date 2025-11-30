@@ -16,5 +16,4 @@ func Split(s, sep string) []string {
 
 	result = append(result, s[start:])
 	return result
-
 }

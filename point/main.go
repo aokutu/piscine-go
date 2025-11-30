@@ -19,7 +19,7 @@ func Itoa(nbr int) string {
 	number := ""
 	for nbr != 0 {
 		digit := nbr % 10
-		number = string(rune('0' + digit)) + number
+		number = string(rune('0'+digit)) + number
 		nbr /= 10
 	}
 	return number

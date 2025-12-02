@@ -1,20 +1,18 @@
-package main 
+package main
 
-import  "os"
+import "os"
 
 func main() {
 	if len(os.Args) < 2 {
 		os.Stdout.Write([]byte(" "))
 	} else {
-
-		os.Args = append(os.Args[:0], os.Args[0+1:]...)
-		for i := range os.Args {
-			filename := os.Args[i]
+		os.Args = append(os.Args[:0], os.Args[1:]...)
+		for _, filename := range os.Args {
 			content, err := os.ReadFile(filename)
 			if err != nil {
 				panic(err)
 			}
-			os.Stdout.Write([]byte(content))
+			os.Stdout.Write(content)
 		}
 	}
 }

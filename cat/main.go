@@ -10,7 +10,9 @@ func main() {
 		for _, filename := range os.Args {
 			content, err := os.ReadFile(filename)
 			if err != nil {
-				panic(err)
+				errorMessage := []byte("ERROR: open " + filename + ": " + err.Error() + "\n")
+				os.Stderr.Write(errorMessage)
+				os.Exit(1) 
 			}
 			os.Stdout.Write(content)
 		}

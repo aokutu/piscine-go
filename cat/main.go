@@ -8,11 +8,24 @@ func main() {
 	if len(os.Args) < 2 {
 		os.Stdout.Write([]byte(" "))
 	} else {
-		filename := os.Args[1]
+
+
+		os.Args = append(os.Args[:0],os.Args[0+1:] ...)
+
+    for i,_ := range os.Args {
+
+  filename := os.Args[i]
 		content, err := os.ReadFile(filename)
 		if err != nil {
 			panic(err)
 		}
-		os.Stdout.Write([]byte(content))
+		os.Stdout.Write([]byte(content)) 
+
 	}
-}
+
+	}
+
+
+		
+	}
+

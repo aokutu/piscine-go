@@ -1,4 +1,4 @@
-package main //x
+package main 
 
 import (
 	"os"
@@ -10,7 +10,7 @@ func main() {
 	} else {
 
 		os.Args = append(os.Args[:0], os.Args[0+1:]...)
-		for i, _ := range os.Args {
+		for i := range os.Args {
 			filename := os.Args[i]
 			content, err := os.ReadFile(filename)
 			if err != nil {

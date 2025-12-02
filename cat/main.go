@@ -4,9 +4,9 @@ import "os"
 
 func main() {
     if len(os.Args) < 2 {
-        return  
+        return
     }
-    
+
     os.Args = append(os.Args[:0], os.Args[1:]...)
 
     for _, filename := range os.Args {

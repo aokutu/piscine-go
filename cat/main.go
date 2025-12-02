@@ -11,7 +11,7 @@ func main() {
 		for _, filename := range os.Args {
 			content, err := os.ReadFile(filename)
 			if err != nil {
-				// Print the error message only once
+				// Print the error message once
 				errorMessage := []byte("ERROR: open " + filename + ": " + err.Error() + "\n")
 				os.Stderr.Write(errorMessage)
 				os.Exit(1)

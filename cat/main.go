@@ -9,7 +9,6 @@ func main() {
 		os.Stdout.Write([]byte(" "))
 	} else {
 		filename := os.Args[1]
-		os.Stdout.Write([]byte(filename))
 		content, err := os.ReadFile(filename)
 		if err != nil {
 			panic(err)

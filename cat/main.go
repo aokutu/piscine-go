@@ -12,8 +12,8 @@ func main() {
 	for _, filename := range os.Args {
 		content, err := os.ReadFile(filename)
 		if err != nil {
-			errorMessage := []byte("ERROR: open " + filename + ": " + err.Error() + "\n")
-			os.Stderr.Write(errorMessage)
+			// Use only the error message without duplicating prefix
+			os.Stderr.Write([]byte("ERROR: " + err.Error() + "\n"))
 			os.Exit(1)
 		}
 		os.Stdout.Write(content)

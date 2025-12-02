@@ -5,7 +5,6 @@ import (
 )
 
 func main() {
-
 	if len(os.Args) < 2 {
 		os.Stdout.Write([]byte(" "))
 	} else {
@@ -17,5 +16,4 @@ func main() {
 		}
 		os.Stdout.Write([]byte(content))
 	}
-
 }

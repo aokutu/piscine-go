@@ -12,7 +12,7 @@ func main() {
 			if err != nil {
 				errorMessage := []byte("ERROR: open " + filename + ": " + err.Error() + "\n")
 				os.Stderr.Write(errorMessage)
-				os.Exit(1) 
+				os.Exit(1)
 			}
 			os.Stdout.Write(content)
 		}

@@ -1,4 +1,4 @@
-package piscine 
+package piscine
 
 func Unmatch(a []int) int {
 	check := make(map[int]int)

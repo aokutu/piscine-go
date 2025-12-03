@@ -18,7 +18,6 @@ func DescendComb() {
 			first = false
 		}
 	}
-	z01.PrintRune('\n') // optional newline at the end
 }
 
 // prints each character of the string as a rune

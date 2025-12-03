@@ -6,7 +6,7 @@ func Unmatch(a []int) int {
 		check[nbr]++
 	}
 	output := -1
-	for key, nbr2 := range check {
+	for key, count := range check {
 		if count%2 != 0 {
 			output = key
 		}

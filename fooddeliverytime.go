@@ -20,7 +20,7 @@ func FoodDeliveryTime(order string) int {
 	for _, item := range orderItems {
 		found := false
 		for _, menuItem := range menu {
-			if item == menuItem.Name {
+			if len(item) == len(menuItem.Name) {
 				totalTime += menuItem.Time
 				found = true
 				break

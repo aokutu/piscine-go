@@ -21,7 +21,6 @@ func FoodDeliveryTime(order string) int {
 	totalTime := 0
 
 	for _, item := range orderItems {
-		item = strings.TrimSpace(item) // remove any extra spaces around each item
 		if item == "" {
 			continue // skip empty parts
 		}

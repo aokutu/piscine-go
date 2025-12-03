@@ -14,5 +14,4 @@ func CollatzCountdown(start int) int {
 		count++
 	}
 	return count
-
 }

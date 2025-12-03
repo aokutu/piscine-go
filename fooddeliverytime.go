@@ -1,6 +1,8 @@
 package piscine
 
-import "strings"
+import (
+	"strings"
+)
 
 type MenuItem struct {
 	Name string
@@ -14,10 +16,16 @@ func FoodDeliveryTime(order string) int {
 		{"nuggets", 12},
 	}
 
-	orderItems := strings.Fields(order) // assuming items separated by space
+	// Split by spaces without trimming automatically
+	orderItems := strings.Split(order, " ")
 	totalTime := 0
 
 	for _, item := range orderItems {
+		item = strings.TrimSpace(item) // remove any extra spaces around each item
+		if item == "" {
+			continue // skip empty parts
+		}
+
 		found := false
 		for _, menuItem := range menu {
 			if strings.EqualFold(item, menuItem.Name) {
@@ -27,7 +35,7 @@ func FoodDeliveryTime(order string) int {
 			}
 		}
 		if !found {
-			return 404
+			return 404 // unknown item
 		}
 	}
 	return totalTime

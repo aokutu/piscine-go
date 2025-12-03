@@ -1,15 +1,16 @@
 package piscine
 
 func Unmatch(a []int) int {
-	check := make(map[int]int)
+	unpaired := make(map[int]bool)
 	for _, nbr := range a {
-		check[nbr]++
-	}
-	output := -1
-	for key, count := range check {
-		if count%2 != 0 {
-			output = key
+		if unpaired[nbr] {
+			delete(unpaired, nbr) // found a pair
+		} else {
+			unpaired[nbr] = true // mark as unpaired
 		}
 	}
-	return output
+	for key := range unpaired { // return the remaining unpaired number
+		return key
+	}
+	return -1
 }

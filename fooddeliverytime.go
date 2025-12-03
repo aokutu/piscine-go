@@ -9,7 +9,7 @@ type MenuItem struct {
 	Time int
 }
 
-ffunc FoodDeliveryTime(order string) int {
+func FoodDeliveryTime(order string) int {
 	menu := []MenuItem{
 		{"burger", 15},
 		{"chips", 10},

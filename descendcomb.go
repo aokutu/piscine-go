@@ -4,9 +4,6 @@ import (
 	"github.com/01-edu/z01"
 )
 
-func main() {
-	DescendComb()
-}
 
 func DescendComb() {
 	first := true

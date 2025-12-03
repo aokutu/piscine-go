@@ -9,22 +9,22 @@ type MenuItem struct {
 	Time int
 }
 
-func FoodDeliveryTime(order string) int {
+ffunc FoodDeliveryTime(order string) int {
 	menu := []MenuItem{
 		{"burger", 15},
 		{"chips", 10},
 		{"nuggets", 12},
 	}
 
-	// Split by spaces without trimming automatically
+	// Return 404 if the input has leading or trailing spaces
+	if len(order) == 0 || order[0] == ' ' || order[len(order)-1] == ' ' {
+		return 404
+	}
+
 	orderItems := strings.Split(order, " ")
 	totalTime := 0
 
 	for _, item := range orderItems {
-		if item == "" {
-			continue // skip empty parts
-		}
-
 		found := false
 		for _, menuItem := range menu {
 			if strings.EqualFold(item, menuItem.Name) {
@@ -34,7 +34,7 @@ func FoodDeliveryTime(order string) int {
 			}
 		}
 		if !found {
-			return 404 // unknown item
+			return 404
 		}
 	}
 	return totalTime

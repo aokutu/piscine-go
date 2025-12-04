@@ -1,7 +1,5 @@
 package piscine
 
-package piscine
-
 func LoafOfBread(str string) string {
 	newstring := ""
 	for _, ch := range str {

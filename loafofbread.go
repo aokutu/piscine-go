@@ -1,5 +1,7 @@
 package piscine
 
+package piscine
+
 func LoafOfBread(str string) string {
 	newstring := ""
 	for _, ch := range str {
@@ -17,7 +19,7 @@ func LoafOfBread(str string) string {
 			newstring2 = newstring2 + string(newstring[a])
 			count++
 		} else {
-			
+
 		}
 		if count == 5 {
 			newstring2 = newstring2 + " "

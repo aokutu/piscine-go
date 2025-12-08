@@ -1,3 +1,4 @@
+// Empty file
 package piscine
 
 func ListSize(l *List) int {

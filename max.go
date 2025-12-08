@@ -1,13 +1,14 @@
-// Empty filep
-package piscine
+// Empty file
+package  piscine
 
 func Max(a []int) int {
-	for b := 0; b < len(a)-1; b++ {
-		for c := 0; c < len(a)-1-b; c++ {
-			if a[c] > a[c+1] {
-				a[c], a[c+1] = a[c+1], a[c]
-			}
-		}
-	}
-	return a[len(a)-1]
+
+  max:=0 
+  for x:=0 ;x<=len(a) -1 ; x++{
+    if a[x] >= max{
+      max = a[x] 
+    }
+  }
+
+  return  max 
 }

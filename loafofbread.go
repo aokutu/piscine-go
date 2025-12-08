@@ -16,7 +16,9 @@ func LoafOfBread(str string) string {
 		if (1+a)%6 != 0 {
 			newstring2 = newstring2 + string(newstring[a])
 			count++
+
 		} 
+		
 		if count == 5 {
 			newstring2 = newstring2 + " "
 			count = 0

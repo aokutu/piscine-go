@@ -8,4 +8,5 @@ func Max(a []int) int {
       max = a[x] 
     }
   }
+  return max
 }

@@ -1,22 +1,8 @@
 package piscine
 
-type TreeNode struct {
-	Data  string
-	Left  *TreeNode
-	Right *TreeNode
-}
-
-func findMin(node *TreeNode) *TreeNode {
-	current := node
-	for current.Left != nil {
-		current = current.Left
-	}
-	return current
-}
-
 func BTreeDeleteNode(root, node *TreeNode) *TreeNode {
-	if root == nil || node == nil {
-		return root
+	if root == nil {
+		return nil
 	}
 	if node.Data < root.Data {
 		root.Left = BTreeDeleteNode(root.Left, node)
@@ -25,13 +11,16 @@ func BTreeDeleteNode(root, node *TreeNode) *TreeNode {
 	} else {
 		if root.Left == nil {
 			return root.Right
-		} else if root.Right == nil {
-			return root.Left
-		} else {
-			successor := findMin(root.Right)
-			root.Data = successor.Data
-			root.Right = BTreeDeleteNode(root.Right, successor)
 		}
+		if root.Right == nil {
+			return root.Left
+		}
+		tmp := root.Right
+		for tmp.Left != nil {
+			tmp = tmp.Left
+		}
+		root.Data = tmp.Data
+		root.Right = BTreeDeleteNode(root.Right, tmp)
 	}
 	return root
 }
